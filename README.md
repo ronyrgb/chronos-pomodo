@@ -74,3 +74,4 @@ export default defineConfig([
 ])
 ```
 # chronos-pomodo
+# chronos-pomodo
